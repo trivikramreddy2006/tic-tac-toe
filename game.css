@@ -1,0 +1,23 @@
+#one {
+    border-collapse: collapse; /* merge borders */
+    width: auto; /* shrink to fit */
+  }
+
+#one td {
+    font-size: 4rem;
+    width: 150px;
+    height: 150px;
+    border: 5px solid black !important; /* override Bootstrap */
+    text-align: center;
+    vertical-align: middle;
+  }
+
+  /* Optional: center table in container */
+  #one {
+    margin: 0 auto;
+  }
+body{
+    background-color: aqua;
+    text-align: center;
+    font-family: 'courier new',monospace;
+}
