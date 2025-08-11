@@ -1,23 +1,32 @@
 #one {
-    border-collapse: collapse; /* merge borders */
-    width: auto; /* shrink to fit */
-  }
+    border-collapse: collapse;
+    margin: 0 auto; 
+    width: auto;
+}
 
 #one td {
     font-size: 4rem;
     width: 150px;
     height: 150px;
-    border: 5px solid black !important; /* override Bootstrap */
+    border: 5px solid black !important; 
     text-align: center;
     vertical-align: middle;
-  }
+    transition: background-color 0.2s ease;
+}
 
-  /* Optional: center table in container */
-  #one {
-    margin: 0 auto;
-  }
-body{
-    background-color: aqua;
-    text-align: center;
-    font-family: 'courier new',monospace;
+#one td:hover {
+    background-color: #f0f0f0; 
+    transform: scale(1.05);
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#start {
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+#start:hover {
+    background-color: #0056b3;
+    transform: scale(1.05); 
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
 }

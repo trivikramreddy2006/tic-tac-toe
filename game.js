@@ -1,9 +1,11 @@
-//restart button
+
 var restart=document.querySelector("#start");
+
 
 var squares=document.querySelectorAll("td");
 var player="X";
 var game=true;
+
 
 function clearboard(){
 
@@ -18,6 +20,7 @@ var combinations=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6
 
 
 restart.addEventListener('click',clearboard);
+clearboard();
 
 function changemarker(){
   if(!game||this.textContent!==" "){return;}
@@ -50,22 +53,17 @@ function checkwinner(){
         alert("draw!");
       }
 }
-
-
+//for loop to add event listeners to all the squares
 for(var i=0;i<squares.length;i++){
     squares[i].addEventListener("click",changemarker);
 }
 squares.forEach(function(squares){
     squares.addEventListener("mouseover",function(){
-        if(this.textContent==="X"){
-            squares.style.color="blue";
-        }
-        else{
+        
         squares.style.backgroundColor="yellow";
-        }
+        
     });
 });
-
 squares.forEach(function(squares){
     squares.addEventListener("mouseout",function(){
         squares.style.backgroundColor="white";
